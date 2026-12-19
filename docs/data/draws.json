@@ -4,11 +4,24 @@
     "https://raw.githubusercontent.com/ioahKwon/Korean-Lottery-games-Analysis/master/data/lotto.csv"
   ],
   "sourceLabel": "Lottolyzer + 공개 CSV",
-  "generatedAt": "2026-12-13",
-  "drawCount": 1254,
+  "generatedAt": "2026-12-19",
+  "drawCount": 1255,
   "firstRound": 1,
-  "lastRound": 1254,
+  "lastRound": 1255,
   "draws": [
+    {
+      "round": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27
+    },
     {
       "round": 1254,
       "date": "2026-12-12",
